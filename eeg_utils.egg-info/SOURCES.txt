@@ -1,0 +1,5 @@
+setup.py
+eeg_utils.egg-info/PKG-INFO
+eeg_utils.egg-info/SOURCES.txt
+eeg_utils.egg-info/dependency_links.txt
+eeg_utils.egg-info/top_level.txt
